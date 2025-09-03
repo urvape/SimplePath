@@ -266,7 +266,7 @@ function Path:Stop()
 	disconnectMoveConnection(self)
 	self._status = Path.StatusType.Idle
 	self._visualWaypoints = destroyVisualWaypoints(self._visualWaypoints)
-	self._events.Stopped:Fire(self._model)
+	self._events.Stopped:Fire(self._agent)
 end
 
 function Path:Run(target)
